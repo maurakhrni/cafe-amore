@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Amoré</title>
+
+    <!--font awesome cdn-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<!-- header section starts -->
+
+<header class="header">
+
+    <div class="header-container">
+
+        <!-- Logo -->
+        <a href="#" class="logo">
+            <img src="images/logo1.png" alt="">
+        </a>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#review">Review</a>
+        </nav>
+
+        <!-- Icons -->
+        <div class="icons">
+
+            <i class="fas fa-search" id="open-search"></i>
+
+            <!-- CART + BADGE -->
+            <div class="cart-icon-wrapper">
+                <i class="fas fa-shopping-cart" id="open-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+
+            <i class="fas fa-bars" id="open-menu"></i>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Popup Added to Cart -->
+<div id="added-popup" class="added-popup">
+    <span id="added-popup-text"></span>
+</div>
+
+<!-- Search Panel -->
+<div class="side-panel" id="search-panel">
+    <i class="fas fa-times close-btn"></i>
+    <h3>Search</h3>
+    <input type="text" class="input-box" placeholder="Search here...">
+</div>
+
+<!-- Cart Panel -->
+<div class="side-panel" id="cart-panel">
+    <i class="fas fa-times close-btn"></i>
+    <h3>Your Cart</h3>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-total">
+        <h4>Total: <span id="cart-total-price">Rp 0</span></h4>
+    </div>
+
+    <button class="btn checkout-btn">Checkout</button>
+</div>
+
+<!-- CHECKOUT FORM PANEL -->
+<div class="side-panel" id="checkout-panel">
+    <i class="fas fa-times close-btn"></i>
+    <h3>Checkout</h3>
+
+    <div class="checkout-form">
+        <label>Nama Lengkap</label>
+        <input type="text" id="cust-name" class="input-box" placeholder="Nama kamu...">
+
+        <label>Alamat</label>
+        <textarea id="cust-address" class="input-box" placeholder="Alamat lengkap kamu..."></textarea>
+
+        <label>Nomor WhatsApp</label>
+        <input type="text" id="cust-wa" class="input-box" placeholder="08xxxxxxxxxx">
+
+        <label>Catatan (opsional)</label>
+        <textarea id="cust-note" class="input-box" placeholder="Contoh: Jangan terlalu manis"></textarea>
+
+        <button class="btn" id="send-wa">Bayar Sekarang</button>
+    </div>
+</div>
+
+<!-- Menu Panel (Mobile Sidebar) -->
+<div class="side-panel" id="menu-panel">
+    <i class="fas fa-times close-btn"></i>
+    <h3>Main menu</h3>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#review">Review</a>
+</div>
+
+<!-- header section ends -->
+
+<!-- home section starts -->
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>Cafe Amoré</h3>
+        <p>Setiap Tegukan, Cerita Cinta</p>
+    </div>
+
+</section>
+
+<!-- home section ends -->
+
+<!-- about srction starts -->
+
+<section class="about" id="about">
+
+    <h1 class="heading"> <span>about</span> us </h1>
+
+    <div class="row">
+
+        <div class="image slider-container">
+            <div class="slider">
+                <div class="slide"><img src="images/cappuccino4.jpg"></div>
+                <div class="slide"><img src="images/abouticed1.jpg"></div>
+                <div class="slide"><img src="images/aboutmatcha1.jpg"></div>
+                <div class="slide"><img src="images/aboutcaramel1.jpg"></div>
+                <div class="slide"><img src="images/aboutrisotto1.jpg"></div>
+                <div class="slide"><img src="images/aboutcheese1.jpg"></div>
+                <div class="slide"><img src="images/abouttiramisu1.jpg"></div>
+            </div>
+
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+
+
+        <div class="content">
+            <h3>what makes our coffee special</h3>
+            <p>Crafted with a devotion to quiet luxury, Amoré cafe blends italian elegance with refined simplicity.</p>
+            <p>A Placed where every cup is curated with intention, every detail whispers comfort, and every moment feels effortly beatiful. experience a calm, intimate space where taste, atmosphere, and artistry meet.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- about srction ends -->
+
+<!-- menu section starts -->
+
+<section class="menu" id="menu">
+
+    <h1 class="heading"> our <span>menu</span> </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="images/americano2.png" alt="">
+            <h3>iced americano</h3>
+            <div class="price">Rp 43.000</div>
+            <a href="#" 
+                class="btn add-to-cart"
+                data-name="Iced Americano"
+                data-price="43000"
+                data-image="images/americano2.png">
+                add to cart
+            </a>
+        </div>
+
+        <div class="box">
+            <img src="images/matcha2.jpg" alt="">
+            <h3>matcha coffee latte</h3>
+            <div class="price">Rp 45.000</div>
+            <a href="#" 
+                class="btn add-to-cart"
+                data-name="Matcha Coffee Latte"
+                data-price="45000"
+                data-image="images/matcha2.jpg">
+                add to cart
+            </a>
+        </div>
+
+        <div class="box">
+            <img src="images/caramel4.png" alt="">
+            <h3>salted caramel latte</h3>
+            <div class="price">Rp 30.000</div>
+            <a href="#"
+                class="btn add-to-cart"
+                data-name="Salted Caramel Latte"
+                data-price="30000"
+                data-image="images/caramel4.png">
+                add to cart
+            </a>
+        </div>
+
+        <div class="box">
+            <img src="images/risotto2.jpg" alt="">
+            <h3>Creamy mushroom risotto</h3>
+            <div class="price">Rp 80.000</div>
+            <a href="#"
+                class="btn add-to-cart"
+                data-name="Creamy Mushroom Risotto"
+                data-price="80000"
+                data-image="images/risotto2.jpg">
+                add to cart
+            </a>
+        </div>
+
+        <div class="box">
+            <img src="images/cheescake2.jpg" alt="">
+            <h3>cheesecake</h3>
+            <div class="price">Rp 25.000</div>
+            <a href="#"
+                class="btn add-to-cart"
+                data-name="Cheesecake"
+                data-price="25000"
+                data-image="images/cheescake2.jpg">
+                add to cart
+            </a>
+        </div>
+
+        <div class="box">
+            <img src="images/tiramisu2.jpg" alt="">
+            <h3>italian tiramisu</h3>
+            <div class="price">Rp 38.000</div>
+            <a href="#"
+                class="btn add-to-cart"
+                data-name="Italian Tiramisu"
+                data-price="38000"
+                data-image="images/tiramisu2.jpg">
+                add to cart
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- menu section ends -->
+
+<!-- review section starts -->
+
+<section class="review" id="review">
+
+    <h1 class="heading"> customer's <span>review</span> </h1>
+
+    <div class="box-container">
+
+
+        <div class="box">
+            <img src="images/juyeon.jpg" class="user" alt="">
+            <h3>Juyeon</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            <p>salted caramel-nya lembut banget, manisnya pas dan ngga bikin enek. cheesecake-nya juga creamy dan langsung meleleh di mulut. kombinasi favorite setiap kali kesini!</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="images/mingyu.jpg" class="user" alt="">
+            <h3>Mingyu</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            <p>matcha lattenya wangi, creamy, dan rasanya halus banget. tiramisu-nya juga autentik banget, nggak terlalu manis tapi tetap rich. bener-bener vibes italia yang elegan.</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="images/cale.jpg" class="user" alt="">
+            <h3>Cale</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            <p>iced americano-nya bold tapi tetap smooth, enak buat yang suka kopi strong. creamy mushroom risotto-nya juga luar biasa teksturnya creamy dan gurih, porsinya pas. keduanya bikin pengalaman makan di sini terasa premium.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- review section ends -->
+
+<!-- footer section starts -->
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT LOGO + DESKRIPSI -->
+    <div class="footer-section">
+      <h2 class="footer-logo">CAFE AMORÉ</h2>
+      <p class="footer-desc">
+        Cafe Amoré adalah tempat dimana rasa, suasana, dan kehangatan bertemu.
+        Dibangun dengan cinta untuk menghadirkan pengalaman yang memorable.
+      </p>
+
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-section">
+      <h3>SUPPORT</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Via Amore Rosato, 12 - Roma, Italia</p>
+      <p><i class="fas fa-phone"></i> 0895 0350 3263</p>
+      <p><i class="fas fa-envelope"></i> cafeamore@gmail.com</p>
+
+      <div class="footer-app">
+        <span><i class="fab fa-android"></i> Android</span>
+        <span><i class="fab fa-apple"></i> iOS</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Café Amoré — All Rights Reserved.
+  </div>
+</footer>
+
+<!-- footer section ends -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- custom js file link -->
+ <script src="js/script.js"></script>
+  
+</body>
+</html>
